@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/ELIOR.Api/ELIOR.Api.csproj" Id="87cf0054-6798-4635-9e96-e3d0da7472cf" />
+  </Folder>
+  <Folder Name="/src/Backend/Modules/" />
+  <Folder Name="/src/Backend/Modules/Employee/">
+    <Project Path="src/Backend/Modules/Employee/ELIOR.Modules.Employee.Application/ELIOR.Modules.Employee.Application.csproj" Id="a3bfe019-6a02-48c3-8519-22f15dd26e6a" />
+    <Project Path="src/Backend/Modules/Employee/ELIOR.Modules.Employee.Domain/ELIOR.Modules.Employee.Domain.csproj" Id="abcac891-3f8f-46d8-8f39-11e6a71714d3" />
+    <Project Path="src/Backend/Modules/Employee/ELIOR.Modules.Employee.Infrastructure/ELIOR.Modules.Employee.Infrastructure.csproj" Id="23abdb7b-b748-4e2b-892d-611d169e27ec" />
+  </Folder>
+  <Folder Name="/src/Backend/Modules/Vehicle/">
+    <Project Path="src/Backend/Modules/Vehicle/ELIOR.Modules.Vehicle.Application/ELIOR.Modules.Vehicle.Application.csproj" Id="21a4d1d2-4613-4166-99ef-0717e9f345c8" />
+    <Project Path="src/Backend/Modules/Vehicle/ELIOR.Modules.Vehicle.Domain/ELIOR.Modules.Vehicle.Domain.csproj" Id="cbfad311-eb8f-4db7-a62c-c54ca8da648f" />
+    <Project Path="src/Backend/Modules/Vehicle/ELIOR.Modules.Vehicle.Infrastructure/ELIOR.Modules.Vehicle.Infrastructure.csproj" Id="12feef08-5030-4597-8776-61cf61f0574e" />
+  </Folder>
+</Solution>
